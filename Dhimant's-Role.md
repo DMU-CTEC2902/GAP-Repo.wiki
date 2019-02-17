@@ -1,0 +1,1 @@
+In this assignment I am working as System analyst/ coordinator. My main role is to creating diagrams for the programmers such as modelling, designing and analysing the system.   

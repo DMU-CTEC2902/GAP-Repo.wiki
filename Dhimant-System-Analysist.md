@@ -1,1 +1,0 @@
-I will work on UML, Class diagram and designing part.  
