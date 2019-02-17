@@ -2,13 +2,16 @@ Welcome to the GAP-Repo wiki! We are working on the Film Review Project.
 
 Components for Website.
 * Home Page
-* Discover
-  - Movies
-  - TV Shows
+  Top 5 Movies
 * Movies
   - Top Rated
   - Popular
-  - Upcoming
-  - Now Playing
+  - Users Review 
+* Genre
+  - Action
+  - Thriller
+  - Comedy
+  - Romantic
 * People
-  - About Actor
+  - Actor
+  - Director
