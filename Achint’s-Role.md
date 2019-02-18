@@ -6,5 +6,3 @@ UML Diagram
 ERDs 
 Class Diagram 
 Sketches 
-
-Here we will create a website that allows users to review films, add descriptions and add their reviews of film. We have also created a 
