@@ -1,4 +1,4 @@
-Welcome to the GAP-Repo wiki! We are working on the Film Review Project. 
+Welcome to the GAP-Repo wiki! We are working on the FILM REVIEW WEBSITE Project. 
 
 Components for Website.
 * Home Page
