@@ -2,10 +2,12 @@ Hello, my name is Weijie. In this assignment, our team selected the “Film Revi
 
 This is what I am going to do
 
-  Home Page
-- Top 10 Movies
-- Registration/Login
+  
+Movies
+* Top Rated
+* Popular
+* Users Review
+People 
+* Actor
+* Director
 
-This is what we work together
-
-  Genres
