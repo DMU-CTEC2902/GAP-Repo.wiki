@@ -1,9 +1,11 @@
 Hello, my name is Weijie. In this assignment, our team selected the “Film Review Website” as our project, and I am the developer role in our team. As a developer, I and one of our team will be responsible for the code for the entire project. We will complete a part of the code separately and check if the other party's code needs improvement. Our team will meet once a week to discuss and where there is not enough improvement.
 
 This is what I am going to do
+
   Home Page
 - Top 10 Movies
 - Registration/Login
 
 This is what we work together
+
   Genres
