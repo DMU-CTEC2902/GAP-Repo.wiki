@@ -2,12 +2,12 @@ Hello, my name is Weijie. In this assignment, our team selected the “Film Revi
 
 This is what I am going to do
 
-  
-Movies
-* Top Rated
-* Popular
-* Users Review
-People 
-* Actor
-* Director
+    Movies
+ * Top Rated
+ * Popular
+ * Users Review
+
+    People 
+ * Actor
+ * Director
 
