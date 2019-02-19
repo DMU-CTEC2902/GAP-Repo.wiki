@@ -1,6 +1,6 @@
 Welcome to the GAP-Repo wiki! We are working on the FILM REVIEW WEBSITE Project. 
 
-Components for Website.
+Pages for Website.
 * Home Page
   - Top 10 Movies
   - Registration/Login
