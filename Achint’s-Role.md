@@ -7,4 +7,5 @@ Some of diagrams that I and Dhimant will be completing as a Analyst will be:
 * E-R Diagram 
 * UseCase Diagram 
 * Documentation (I and Dhimant will work together)
+
 I will also help with developing the system as much as I can.
