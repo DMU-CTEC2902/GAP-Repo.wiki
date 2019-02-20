@@ -6,6 +6,5 @@ Some of diagrams that I and Dhimant will be completing as a Analyst will be:
 UML Diagram 
 ERDs 
 Class Diagram 
-Sketches 
 
 I will also help with developing the system as much as I can.
